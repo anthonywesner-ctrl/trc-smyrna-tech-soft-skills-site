@@ -1,317 +1,455 @@
 # EDS Soft Skills — 20-Week Virtual Workplace Skills Lab
 
-## Classroom posting guide
+Post each item under its matching existing Google Classroom topic. The week-specific game link opens the correct store, lesson focus, four-day sequence, and scenario. Each day contains four 60-minute blocks: 45 minutes of instruction or practice and a 15-minute reset break.
 
-Create one Classwork item for each week using the matching title below. Attach the Virtual Workplace Skills Lab link and select the matching week in the game. Each week has its own workplace setting, focus, learning objectives, and practice scenario. The daily plan uses four 60-minute blocks; each block includes 45 minutes of learning or practice and a 15-minute reset break, for four hours per day.
+## Student directions
 
-**Student directions for every week:** Open the game link for your assigned week. Review that day's objective, complete the four learning blocks with your instructor, try the scenario, and explain why you chose your response. The game works in a web browser on a phone, tablet, or computer. No VR headset or download is needed. Turn on spoken prompts if helpful.
+Open the link for your assigned week. Complete the four days of learning activities with your instructor. Try the scenario, read the feedback, and explain your choice. The browser game works on a computer, tablet, or phone. No VR headset or download is needed. Spoken prompts are optional.
 
-**Classwork point suggestion:** 20 points per week: participation and practice (10), explanation of the response (5), and reflection or teach-back (5). Adapt scoring to the class's plan.
+## Suggested weekly participation score: 20 points
+
+Practice and participation: 10 points; explanation of reasoning: 5 points; reflection or teach-back: 5 points.
 
 ---
 
-## Week 1 — Introduction: Communication at Work
+## Week 1 — Introduction: Introduction: Communication Skills
 
 **Workplace:** Neighborhood Grocery  
-**Skills:** Verbal communication, written communication, introductions, active listening, presentation.
+**Topic:** Starting a workplace conversation  
+**Skills:** Professional greetings, Verbal communication, Open questions, Active listening.
 
-**Learning goals:** Practice a professional greeting; ask a clear open question; listen before responding; write a short, useful workplace update; give a brief teach-back.
+**Learning goal:** Start a friendly workplace conversation, ask clear questions, listen for the need, and respond with useful information.
 
-**Five-day sequence:** 1) Welcome and professional introductions. 2) Clear verbal communication. 3) Listening for a customer's need. 4) Workplace writing and asynchronous messages. 5) Presentation, review, and teach-back.
+**Four-day sequence:**
+1. Welcome and introductions
+2. Starting a workplace conversation
+3. Clear words and respectful tone
+4. Listening and checking understanding and Presentation and teach-back
 
-**Practice challenge:** A customer is looking for a product but is unsure what it is called and seems rushed. Greet them, ask an open question, listen, and explain what you would do next.
+**Practice scenario:** A customer is looking for a product but is unsure what it is called and seems rushed. How should you begin?
 
-**Reflection:** Which question helped you understand the customer's need? What information would you include in a coworker message?
+**Reflection:** Describe how you would use professional greetings in this situation. What would you say or do next?
+
+**Open the Week 1 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=1
 
 ---
 
-## Week 2 — Active Listening and Clarifying
+## Week 2 — Communication: Active Listening and Responding
 
 **Workplace:** Community Pharmacy  
-**Skills:** Attention, clarifying questions, paraphrasing, respectful response.
+**Topic:** Listening and responding  
+**Skills:** Attention, Clarifying questions, Paraphrasing, Respectful response.
 
-**Learning goals:** Avoid interrupting; identify the main request; paraphrase accurately; confirm the next step.
+**Learning goal:** Show attention, avoid interrupting, restate the request in your own words, and confirm the next step.
 
-**Five-day sequence:** 1) Listening without interrupting. 2) Open and clarifying questions. 3) Paraphrasing a request. 4) Confirming next steps. 5) Listening skills teach-back.
+**Four-day sequence:**
+1. Listening without interrupting
+2. Open and clarifying questions
+3. Paraphrasing a request
+4. Confirming next steps and Listening teach-back
 
-**Practice challenge:** A customer says their pickup text is confusing. Restate what you understood and ask if you got it right before giving directions.
+**Practice scenario:** A customer says their pickup message is confusing. Which response best checks your understanding?
 
-**Reflection:** What did you hear? What did you ask to confirm? How can listening prevent a mix-up?
+**Reflection:** Describe how you would use attention in this situation. What would you say or do next?
 
----
-
-## Week 3 — Teamwork and Collaboration
-
-**Workplace:** Home Improvement Store  
-**Skills:** Cooperation, shared goals, coordination, giving credit.
-
-**Learning goals:** Offer and request help; share useful details; coordinate a handoff; recognize contributions.
-
-**Five-day sequence:** 1) Roles and shared goals. 2) Offering and asking for help. 3) Sharing useful information. 4) Coordinating a handoff. 5) Team problem-solving challenge.
-
-**Practice challenge:** A coworker is helping a customer find a part. Offer to check stock, confirm the exact item, and report back promptly.
-
-**Reflection:** What information did your teammate need? How did your update support the shared goal?
+**Open the Week 2 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=2
 
 ---
 
-## Week 4 — Emotional Intelligence and Empathy
+## Week 3 — Communication: Tone, Feedback, and Teach-Back
 
-**Workplace:** Clothing Boutique  
-**Skills:** Recognizing emotions, empathy, self-awareness, calm tone.
+**Workplace:** Neighborhood Café  
+**Topic:** Tone, feedback, and teach-back  
+**Skills:** Tone of voice, Giving feedback, Receiving feedback, Teach-back.
 
-**Learning goals:** Notice possible emotions without assuming; acknowledge a concern; choose a calm response; offer a practical option.
+**Learning goal:** Match your tone to the situation, give kind and specific feedback, and repeat key information to confirm understanding.
 
-**Five-day sequence:** 1) Naming emotions respectfully. 2) Showing empathy without assumptions. 3) Managing your response. 4) Calm and supportive language. 5) Empathy reflection.
+**Four-day sequence:**
+1. How tone changes meaning
+2. Listening to feedback
+3. Giving specific feedback
+4. Teach-back and checking understanding and Role-play and reflection
 
-**Practice challenge:** A shopper is disappointed because a size is unavailable. Acknowledge the disappointment, then offer to check another location or a similar option.
+**Practice scenario:** A coworker speaks too quietly for customers to hear. How can you give feedback respectfully?
 
-**Reflection:** What words showed empathy? How did you avoid judging the customer's feelings?
+**Reflection:** Describe how you would use tone of voice in this situation. What would you say or do next?
 
----
-
-## Week 5 — Conflict Resolution and Negotiation
-
-**Workplace:** Electronics Store  
-**Skills:** Calm problem-solving, identifying shared interests, options, fair agreements.
-
-**Learning goals:** Keep a respectful tone; identify the concern; check facts; explore options and agree on a next step.
-
-**Five-day sequence:** 1) Staying calm in disagreement. 2) Identifying the real concern. 3) Offering fair options. 4) Negotiating a practical next step. 5) Conflict-resolution role-play.
-
-**Practice challenge:** A customer says a sale price did not appear at checkout. Invite them to review the shelf tag and receipt together before deciding what to do.
-
-**Reflection:** Which facts did you check? What option respected both the customer and workplace process?
+**Open the Week 3 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=3
 
 ---
 
-## Week 6 — Persuasion and Service Orientation
-
-**Workplace:** Garden Center  
-**Skills:** Needs-based recommendations, honesty, customer choice, service.
-
-**Learning goals:** Ask about preferences; connect options to stated needs; explain benefits honestly; respect a customer's decision.
-
-**Five-day sequence:** 1) Asking about needs and preferences. 2) Matching options to needs. 3) Explaining benefits honestly. 4) Respecting a decision. 5) Service recommendation practice.
-
-**Practice challenge:** A customer wants a plant for a shady balcony. Ask about care preferences, then compare suitable options without pressuring them.
-
-**Reflection:** How did your recommendation fit the customer's needs? How did you preserve their choice?
-
----
-
-## Week 7 — Networking and Intercultural Awareness
-
-**Workplace:** International Market  
-**Skills:** Respectful introductions, cultural curiosity, inclusive language, relationship-building.
-
-**Learning goals:** Introduce yourself professionally; ask respectful questions; avoid assumptions; adapt communication with care.
-
-**Five-day sequence:** 1) Professional introductions. 2) Respectful curiosity. 3) Inclusive language. 4) Adapting communication. 5) Connection and awareness reflection.
-
-**Practice challenge:** A new coworker uses a different communication style. Introduce yourself and ask how they prefer to coordinate tasks.
-
-**Reflection:** What assumption did you avoid? How can a respectful question help a team connect?
-
----
-
-## Week 8 — Critical and Analytical Thinking
-
-**Workplace:** Bookstore  
-**Skills:** Checking details, separating facts from assumptions, using evidence, explaining reasoning.
-
-**Learning goals:** Gather relevant details; verify information; compare evidence; explain how you reached a decision.
-
-**Five-day sequence:** 1) Facts, opinions, and assumptions. 2) Checking details. 3) Comparing information. 4) Explaining reasoning. 5) Evidence-based decision practice.
-
-**Practice challenge:** Two shelves show different prices for the same book. Check the item label and current pricing information; ask a supervisor if the difference remains unclear.
-
-**Reflection:** Which details were facts? What did you verify before answering?
-
----
-
-## Week 9 — Creative and Complex Problem-Solving
-
-**Workplace:** Furniture Showroom  
-**Skills:** Defining a problem, generating options, testing ideas, creative thinking.
-
-**Learning goals:** State the problem; identify constraints; generate multiple options; choose and adjust a workable solution.
-
-**Five-day sequence:** 1) Define the problem. 2) Generate multiple options. 3) Compare benefits and limits. 4) Try and adjust a solution. 5) Creative solution challenge.
-
-**Practice challenge:** A customer likes a display table but it will not fit through their doorway. Ask for dimensions and explore a smaller option or delivery solution.
-
-**Reflection:** What was the constraint? Which alternatives did you consider?
-
----
-
-## Week 10 — Decision-Making and Judgment
-
-**Workplace:** Pet Supply Store  
-**Skills:** Comparing options, consequences, policy awareness, good judgment.
-
-**Learning goals:** Identify the decision; compare possible actions; consider consequences; recognize when to ask a qualified person.
-
-**Five-day sequence:** 1) Identifying a decision. 2) Comparing options. 3) Considering consequences. 4) Knowing when to ask for help. 5) Judgment scenario review.
-
-**Practice challenge:** A customer asks whether a food is safe for a pet with a medical condition. Share verified product details and suggest asking the veterinarian about medical advice.
-
-**Reflection:** What was within your role? When should a worker refer a question?
-
----
-
-## Week 11 — Adaptability, Flexibility, and Resilience
-
-**Workplace:** Airport Travel Shop  
-**Skills:** Changing priorities, flexibility, recovery after setbacks, composure.
-
-**Learning goals:** Respond to new information; adjust a plan; recover after a mistake; communicate realistic updates.
-
-**Five-day sequence:** 1) Handling a change in plans. 2) Adjusting priorities. 3) Recovering after mistakes. 4) Staying steady under pressure. 5) Adaptability practice.
-
-**Practice challenge:** A delivery is delayed and several customers are waiting. Share accurate information, check alternatives, and explain when you can provide another update.
-
-**Reflection:** What changed? How did you update the plan without making a promise you could not keep?
-
----
-
-## Week 12 — Curiosity and Lifelong Learning
-
-**Workplace:** Technology Store  
-**Skills:** Asking questions, learning from feedback, practice, growth mindset.
-
-**Learning goals:** Ask for a demonstration; practice a new task; use feedback; set a small learning goal.
-
-**Five-day sequence:** 1) Curiosity at work. 2) Asking for demonstrations. 3) Using feedback. 4) Learning from mistakes. 5) Personal learning goal.
-
-**Practice challenge:** You are unsure how to use a new inventory scanner. Ask a trained coworker to demonstrate, practice safely, and check your understanding.
-
-**Reflection:** What did you learn? What is one skill you want to keep practicing?
-
----
-
-## Week 13 — Leadership, Mentorship, and Coaching
-
-**Workplace:** Sporting Goods Store  
-**Skills:** Leading by example, encouragement, helpful feedback, mentorship.
-
-**Learning goals:** Model a task; encourage a teammate; give specific and respectful feedback; coach with questions.
-
-**Five-day sequence:** 1) Leadership through example. 2) Encouraging a teammate. 3) Giving useful feedback. 4) Coaching through questions. 5) Mentorship practice.
-
-**Practice challenge:** A new teammate is nervous about greeting customers. Model a greeting, invite them to try, and share one specific encouraging tip.
-
-**Reflection:** How did you support the teammate while helping them build independence?
-
----
-
-## Week 14 — Delegation and Coordination
-
-**Workplace:** Restaurant and Café  
-**Skills:** Clear task assignment, roles, check-ins, coordinating work.
-
-**Learning goals:** Clarify who is doing each task; make clear requests; coordinate timing; check progress respectfully.
-
-**Five-day sequence:** 1) Roles and responsibilities. 2) Clear task requests. 3) Coordinating timing. 4) Checking progress respectfully. 5) Team workflow exercise.
-
-**Practice challenge:** Several café orders are ready, and the pickup counter is crowded. Confirm who handles each order, call names clearly, and update teammates about delays.
-
-**Reflection:** What role or update helped prevent confusion?
-
----
-
-## Week 15 — Time Management and Prioritization
-
-**Workplace:** Convenience Store  
-**Skills:** Priorities, planning, organization, time awareness.
-
-**Learning goals:** List tasks; distinguish urgency; plan a work period; adjust when safety or customer needs arise.
-
-**Five-day sequence:** 1) List and organize tasks. 2) Urgency and importance. 3) Plan a work period. 4) Adjust when interrupted. 5) Prioritization challenge.
-
-**Practice challenge:** You are restocking, a customer needs help, and a spill is reported. Secure the spill area and alert the appropriate coworker before returning to other tasks.
-
-**Reflection:** Which task affected safety most? How did you communicate the change in priorities?
-
----
-
-## Week 16 — Initiative, Motivation, and Accountability
-
-**Workplace:** Hardware and Tool Rental  
-**Skills:** Taking initiative, following through, owning mistakes, self-motivation.
-
-**Learning goals:** Notice a need; take an appropriate next step; follow through on a commitment; own and correct an error.
-
-**Five-day sequence:** 1) Recognizing a need. 2) Taking appropriate initiative. 3) Following through. 4) Owning and correcting mistakes. 5) Accountability reflection.
-
-**Practice challenge:** A customer's reserved tool is missing from the pickup shelf. Check the reservation, contact the right coworker, and keep the customer updated.
-
-**Reflection:** What did you take responsibility for? How did you keep the customer informed?
-
----
-
-## Week 17 — Attention to Detail and Dependability
-
-**Workplace:** Grocery Checkout and Pickup  
-**Skills:** Accuracy, checking work, reliability, consistent follow-through.
-
-**Learning goals:** Check important details; use a simple checklist; catch mismatches; communicate early about a delay.
-
-**Five-day sequence:** 1) Accuracy in routine work. 2) Using a checklist. 3) Double-checking details. 4) Communicating a delay. 5) Dependability practice.
-
-**Practice challenge:** A pickup item does not match the customer's note. Pause, compare the details, and resolve the mismatch before marking the order complete.
-
-**Reflection:** What detail might have been missed? How did your check protect the customer?
-
----
-
-## Week 18 — Professionalism and Workplace Integrity
+## Week 4 — Work Ethic: Reliability and Accountability
 
 **Workplace:** Department Store  
-**Skills:** Professional conduct, honesty, privacy, respect, boundaries.
+**Topic:** Reliability and accountability  
+**Skills:** Punctuality, Following through, Communication, Owning responsibilities.
 
-**Learning goals:** Use respectful conduct; protect private information; follow workplace expectations; ask for guidance when needed.
+**Learning goal:** Arrive prepared, keep commitments, communicate early about barriers, and follow through on assigned tasks.
 
-**Five-day sequence:** 1) Professional behavior. 2) Honesty and trust. 3) Privacy and boundaries. 4) Respectful workplace conduct. 5) Integrity decisions.
+**Four-day sequence:**
+1. Being ready for a shift
+2. Keeping commitments
+3. Planning a task
+4. Communicating a delay and Reliability scenario review
 
-**Practice challenge:** A customer asks you to share another shopper's phone number from an order record. Protect the shopper's privacy and follow the correct workplace process.
+**Practice scenario:** You realize you may be late because your bus is delayed. What is the most dependable action?
 
-**Reflection:** What information should remain private? What is the right process if you are unsure?
+**Reflection:** Describe how you would use punctuality in this situation. What would you say or do next?
 
----
-
-## Week 19 — Humility and Growth through Feedback
-
-**Workplace:** Craft and Hobby Store  
-**Skills:** Receiving feedback, self-reflection, respectful questions, improvement.
-
-**Learning goals:** Listen to feedback calmly; ask for an example; reflect on the impact; try a specific improvement.
-
-**Five-day sequence:** 1) Receiving feedback calmly. 2) Asking for examples. 3) Reflecting on impact. 4) Trying a new approach. 5) Growth plan.
-
-**Practice challenge:** A supervisor says your written updates are missing details. Thank them, ask which details to include, and apply the guidance in your next update.
-
-**Reflection:** What feedback did you receive? What is one specific step you will try?
+**Open the Week 4 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=4
 
 ---
 
-## Week 20 — Putting Soft Skills Together
+## Week 5 — Work Ethic: Professional Choices and Feedback
+
+**Workplace:** Clothing Boutique  
+**Topic:** Professional choices and feedback  
+**Skills:** Professional language, Appropriate conduct, Receiving feedback, Correcting mistakes.
+
+**Learning goal:** Use respectful workplace language, make professional choices, and respond constructively to feedback.
+
+**Four-day sequence:**
+1. Professional choices at work
+2. Respectful words and tone
+3. Accepting feedback
+4. Correcting a mistake and Professionalism teach-back
+
+**Practice scenario:** A supervisor asks you to use a more professional greeting after you speak casually to a customer. What should you do?
+
+**Reflection:** Describe how you would use professional language in this situation. What would you say or do next?
+
+**Open the Week 5 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=5
+
+---
+
+## Week 6 — Customer Service: Every Customer Matters
+
+**Workplace:** Neighborhood Service Counter  
+**Topic:** Customer service fundamentals  
+**Skills:** Welcoming service, Respect, Patience, Follow-through.
+
+**Learning goal:** Give every customer a respectful welcome, listen to what they need, and follow through on a helpful next step.
+
+**Four-day sequence:**
+1. Every customer deserves respect
+2. Welcoming customers
+3. Patient service
+4. Following through and Customer care reflection
+
+**Practice scenario:** Two customers arrive at the same time. One is asking for help and the other is waiting quietly. What is a fair first step?
+
+**Reflection:** Describe how you would use welcoming service in this situation. What would you say or do next?
+
+**Open the Week 6 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=6
+
+---
+
+## Week 7 — Customer Service: Finding Out What a Customer Needs
+
+**Workplace:** Garden Center  
+**Topic:** Discovering customer needs  
+**Skills:** Open questions, Listening, Clarifying preferences, Matching options.
+
+**Learning goal:** Ask questions before recommending a product so the response fits the customer's goal, preferences, and limits.
+
+**Four-day sequence:**
+1. Open questions
+2. Listening for details
+3. Clarifying preferences
+4. Matching options to needs and Needs-discovery practice
+
+**Practice scenario:** A customer wants a plant for a shady balcony but is unsure what to buy. What should you do first?
+
+**Reflection:** Describe how you would use open questions in this situation. What would you say or do next?
+
+**Open the Week 7 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=7
+
+---
+
+## Week 8 — Customer Service: Handling Concerns Respectfully
+
+**Workplace:** Electronics Store  
+**Topic:** Respectful concern response  
+**Skills:** Staying calm, Acknowledging concerns, Checking facts, Offering next steps.
+
+**Learning goal:** Listen to a concern without arguing, check relevant details, and explain a fair next step.
+
+**Four-day sequence:**
+1. Listening to a concern
+2. Acknowledging the impact
+3. Checking facts
+4. Offering respectful next steps and Concern-response role-play
+
+**Practice scenario:** A customer says a sale price did not appear at checkout. What is a respectful first response?
+
+**Reflection:** Describe how you would use staying calm in this situation. What would you say or do next?
+
+**Open the Week 8 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=8
+
+---
+
+## Week 9 — Teamwork: Working Toward a Shared Goal
+
+**Workplace:** Home Improvement Store  
+**Topic:** Teamwork and collaboration  
+**Skills:** Cooperation, Shared goals, Coordination, Giving updates.
+
+**Learning goal:** Coordinate tasks with coworkers, share useful details, and keep the team goal in view.
+
+**Four-day sequence:**
+1. Team roles and shared goals
+2. Offering and asking for help
+3. Sharing useful information
+4. Coordinating a handoff and Team problem-solving
+
+**Practice scenario:** A coworker is helping a customer find a part and needs a stock check. What can you do?
+
+**Reflection:** Describe how you would use cooperation in this situation. What would you say or do next?
+
+**Open the Week 9 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=9
+
+---
+
+## Week 10 — Teamwork: Respect, Opinions, and Disagreement
+
+**Workplace:** Restaurant Team Counter  
+**Topic:** Respectful disagreement  
+**Skills:** Respectful language, Listening to different views, Finding common ground, Fair decisions.
+
+**Learning goal:** Listen to another opinion, explain your view calmly, and look for a decision that supports the shared goal.
+
+**Four-day sequence:**
+1. Different opinions at work
+2. Listening before responding
+3. Disagreeing respectfully
+4. Finding common ground and Shared decision role-play
+
+**Practice scenario:** A teammate prefers a different way to organize the pickup area. How can you respond?
+
+**Reflection:** Describe how you would use respectful language in this situation. What would you say or do next?
+
+**Open the Week 10 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=10
+
+---
+
+## Week 11 — Self-Advocacy: Knowing Your Strengths and Support Needs
+
+**Workplace:** Bookstore  
+**Topic:** Recognizing strengths and support needs  
+**Skills:** Naming strengths, Noticing support needs, Self-awareness, Planning.
+
+**Learning goal:** Identify what you do well, notice when support helps, and explain your needs in a work-focused way.
+
+**Four-day sequence:**
+1. Recognizing personal strengths
+2. Noticing challenging tasks
+3. Identifying helpful supports
+4. Connecting supports to success and Strengths and support plan
+
+**Practice scenario:** You organize shelves well but find multi-step spoken directions hard to remember. What is a useful way to advocate for yourself?
+
+**Reflection:** Describe how you would use naming strengths in this situation. What would you say or do next?
+
+**Open the Week 11 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=11
+
+---
+
+## Week 12 — Self-Advocacy: Making a Workplace Request
+
+**Workplace:** Technology Store  
+**Topic:** Making a clear self-advocacy request  
+**Skills:** Clear requests, Explaining what helps, Professional timing, Follow-up.
+
+**Learning goal:** Make a respectful, specific request, describe how it helps your work, and agree on a next step.
+
+**Four-day sequence:**
+1. What makes a request clear
+2. Choosing the right person
+3. Explaining what helps
+4. Following up respectfully and Request practice
+
+**Practice scenario:** The service counter is noisy, and you have trouble hearing task instructions. What could you say?
+
+**Reflection:** Describe how you would use clear requests in this situation. What would you say or do next?
+
+**Open the Week 12 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=12
+
+---
+
+## Week 13 — Workplace Rights and the ADA: Respect and Fairness
+
+**Workplace:** Community Grocery Market  
+**Topic:** Respect and fairness at work  
+**Skills:** Respect, Fair treatment, Privacy, Knowing where to ask.
+
+**Learning goal:** Treat coworkers fairly, respect privacy, and know when to ask a supervisor or qualified resource about workplace concerns.
+
+**Four-day sequence:**
+1. Respectful treatment
+2. Fairness and inclusion
+3. Privacy at work
+4. Getting reliable help and Respect and fairness reflection
+
+**Practice scenario:** A coworker says they need a workplace adjustment. What is a respectful response?
+
+**Reflection:** Describe how you would use respect in this situation. What would you say or do next?
+
+**Open the Week 13 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=13
+
+---
+
+## Week 14 — Workplace Rights and the ADA: Awareness and Accommodations
+
+**Workplace:** Airport Retail Shop  
+**Topic:** Disability awareness and accommodations  
+**Skills:** Accessibility awareness, Respectful communication, Avoiding assumptions, Asking how to help.
+
+**Learning goal:** Notice access barriers, communicate respectfully, avoid assumptions, and ask before offering assistance.
+
+**Four-day sequence:**
+1. What accessibility means at work
+2. Noticing barriers
+3. Asking before assisting
+4. Respecting different needs and Accessible workplace review
+
+**Practice scenario:** A traveler using a mobility aid pauses near a crowded display. What is a respectful way to offer help?
+
+**Reflection:** Describe how you would use accessibility awareness in this situation. What would you say or do next?
+
+**Open the Week 14 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=14
+
+---
+
+## Week 15 — Problem-Solving: Name the Problem and Gather Facts
+
+**Workplace:** Hardware and Tool Rental  
+**Topic:** Defining a problem and gathering facts  
+**Skills:** Describe the problem, Ask questions, Separate facts from guesses, Check details.
+
+**Learning goal:** Describe what is wrong, gather accurate information, and avoid blaming before you understand the situation.
+
+**Four-day sequence:**
+1. Naming the problem clearly
+2. Gathering relevant facts
+3. Separating facts from assumptions
+4. Checking information sources and Fact-finding scenario
+
+**Practice scenario:** A customer says a rented tool is missing a part. What should you do first?
+
+**Reflection:** Describe how you would use describe the problem in this situation. What would you say or do next?
+
+**Open the Week 15 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=15
+
+---
+
+## Week 16 — Problem-Solving: Compare Choices and Consequences
+
+**Workplace:** Furniture Showroom  
+**Topic:** Comparing choices and consequences  
+**Skills:** Options, Benefits and limits, Consequences, Reasoned choice.
+
+**Learning goal:** Generate realistic choices, consider likely outcomes, and select a workable option.
+
+**Four-day sequence:**
+1. Listing possible choices
+2. Comparing benefits
+3. Considering consequences
+4. Choosing a workable option and Decision comparison
+
+**Practice scenario:** A customer likes a table that will not fit through their doorway. What is a useful next step?
+
+**Reflection:** Describe how you would use options in this situation. What would you say or do next?
+
+**Open the Week 16 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=16
+
+---
+
+## Week 17 — Problem-Solving: Choose, Act, and Review
+
+**Workplace:** Pet Supply Store  
+**Topic:** Taking action and reviewing results  
+**Skills:** Choose a plan, Take action, Update people, Review the result.
+
+**Learning goal:** Choose a reasonable next step, carry it out, communicate progress, and check whether it worked.
+
+**Four-day sequence:**
+1. Selecting a plan
+2. Taking the next step
+3. Communicating progress
+4. Checking the result and Act-and-review challenge
+
+**Practice scenario:** A shelf label and checkout price do not match. You checked the item code and still need help. What should you do?
+
+**Reflection:** Describe how you would use choose a plan in this situation. What would you say or do next?
+
+**Open the Week 17 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=17
+
+---
+
+## Week 18 — Self-Care: Managing Stress at Work
+
+**Workplace:** Warehouse Retail Floor  
+**Topic:** Stress management at work  
+**Skills:** Recognizing stress, Healthy reset strategies, Asking for support, Returning to the task.
+
+**Learning goal:** Notice stress signals, use an appropriate reset strategy, and ask for support when you need it.
+
+**Four-day sequence:**
+1. Recognizing stress signals
+2. Using a brief reset
+3. Asking for support
+4. Returning to priorities and Personal stress-management plan
+
+**Practice scenario:** The store becomes busy, and you notice you are rushing and making small mistakes. What is a helpful next step?
+
+**Reflection:** Describe how you would use recognizing stress in this situation. What would you say or do next?
+
+**Open the Week 18 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=18
+
+---
+
+## Week 19 — Self-Care: Professional Boundaries and Burnout Prevention
+
+**Workplace:** Shipping and Office Supply Store  
+**Topic:** Boundaries and burnout prevention  
+**Skills:** Setting respectful boundaries, Managing workload, Asking for help, Work-life balance.
+
+**Learning goal:** Recognize when demands exceed capacity, communicate limits respectfully, and plan a sustainable next step.
+
+**Four-day sequence:**
+1. Recognizing personal limits
+2. Setting a respectful boundary
+3. Managing competing requests
+4. Seeking support early and Healthy work habits reflection
+
+**Practice scenario:** A coworker asks you to take on another task when you already have two urgent assignments. What is a professional response?
+
+**Reflection:** Describe how you would use setting respectful boundaries in this situation. What would you say or do next?
+
+**Open the Week 19 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=19
+
+---
+
+## Week 20 — Workplace Readiness: Review and Teach-Back
 
 **Workplace:** Community Market and Service Desk  
-**Skills:** Communication, problem-solving, teamwork, empathy, professional judgment, accountability.
+**Topic:** Workplace readiness and integrated skills  
+**Skills:** Communication, Teamwork, Problem-solving, Professional follow-through.
 
-**Learning goals:** Combine multiple skills; explain a decision; coordinate with a teammate; reflect on personal growth.
+**Learning goal:** Bring program skills together, explain your decisions, and identify a next step for continued growth.
 
-**Five-day sequence:** 1) Review communication and listening. 2) Combine empathy with problem-solving. 3) Coordinate with a teammate. 4) Choose and explain a fair solution. 5) Final teach-back and growth plan.
+**Four-day sequence:**
+1. Review communication and listening
+2. Combine service and teamwork
+3. Solve a multi-step challenge
+4. Teach back key strategies and Workplace readiness reflection
 
-**Practice challenge:** A customer reports a missing pickup item while a coworker needs help and the service desk line is growing. Acknowledge the concern, clarify the missing item, coordinate support, and explain the next update.
+**Practice scenario:** A customer reports a missing pickup item while a coworker needs help and the service desk line is growing. What is the best approach?
 
-**Reflection:** Which soft skills did you combine? Which skill do you want to keep developing?
+**Reflection:** Describe how you would use communication in this situation. What would you say or do next?
+
+**Open the Week 20 game:** https://anthonywesner-ctrl.github.io/trc-smyrna-tech-soft-skills-site/store-simulator/?week=20
 
 ---
 
-## Weekly game links
-
-Use the published game URL with `?week=1` through `?week=20` to open the matching week directly. For example, Week 1 uses `?week=1` and Week 20 uses `?week=20`. Add the corresponding URL to each week's Classwork item.
-
-**Created and designed by Anthony Wesner.**
+Created and designed by Anthony Wesner.
