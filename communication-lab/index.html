@@ -107,9 +107,9 @@ function speak(t){
    const u=new SpeechSynthesisUtterance(clean);
    if(voice)u.voice=voice;
    u.lang=voice?.lang||'en-US';
-   u.rate=/[?!]$/.test(clean)?.94:.97;
+   u.rate=/[?!]$/.test(clean) ? 0.94 : 0.97;
    u.pitch=.97;u.volume=1;
-   if(index<parts.length-1)u.text=clean+(/[.!?…]$/.test(clean)?'':' .');
+   
    speechSynthesis.speak(u);
  });
 }
