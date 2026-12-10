@@ -5,9 +5,9 @@ A four-hour, immersive customer-service learning experience for IT Coding · Spr
 ## Student experience
 
 - `index.html` is a browser-ready interactive case lab with 20 nuanced workplace scenarios, four skill modules, reflection prompts, feedback, reactions, captioned text dialogue, optional store ambience, and progress tracking.
-- The 3D scene can be viewed through Three.js or Babylon.js. Students can choose a photo preview instead.
+- The 3D scene can be viewed through Three.js or Babylon.js. Students can choose an illustrated store preview instead.
 - `godot/` contains a separate Godot 4 project prototype for an additional engine path.
-- `Customer_Service_Fundamentals_Week_3_Slides.pptx` contains the instructor-led 4-hour lesson with definitions, schedule, scenario practice, and answer guidance in speaker notes.
+- The instructor-led Google Slides lesson includes definitions, the four-hour schedule, scenario practice, and facilitator guidance in speaker notes: https://docs.google.com/presentation/d/1wxE5IvBVsf5AagRR3co0QO5JG_-PXospPkMrG2ILpts/edit
 
 ## Run locally
 
